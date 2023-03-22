@@ -1,17 +1,19 @@
 # ROS2 Plugin  
 #### Authors 
 Cody Hugie
+
 Amos Parmenter
+
 #### Contributors 
-Mathew Popowsk
+Mathew Popowsk (popowskm@oregonstate.edu)
 
-Minh Huynh
+Minh Huynh (huynhmin@oregonstate.edu)
 
-Ryan Roberts
+Ryan Roberts (roberyan@oregonstate.edu)
 
-Ryan Spreier
+Ryan Spreier (spreierr@oregonstate.ed)
 
-Zach Elms  
+Zach Elms (elmsz@oregonstate.edu)
 
 ## Purpose  
 
