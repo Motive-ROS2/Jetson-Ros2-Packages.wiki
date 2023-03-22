@@ -5,15 +5,15 @@ Cody Hugie
 Amos Parmenter
 
 #### Contributors 
-Mathew Popowsk (popowskm@oregonstate.edu)
+Mathew Popowsk popowskm@oregonstate.edu
 
-Minh Huynh (huynhmin@oregonstate.edu)
+Minh Huynh huynhmin@oregonstate.edu
 
-Ryan Roberts (roberyan@oregonstate.edu)
+Ryan Roberts roberyan@oregonstate.edu
 
-Ryan Spreier (spreierr@oregonstate.ed)
+Ryan Spreier spreierr@oregonstate.ed
 
-Zach Elms (elmsz@oregonstate.edu)
+Zach Elms elmsz@oregonstate.edu
 
 ## Purpose  
 
