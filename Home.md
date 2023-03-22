@@ -1,8 +1,12 @@
 # ROS2 Plugin  
 #### Authors 
-Cody Hugie, Amos Parmenter
+Cody Hugie
+Amos Parmenter
 #### Contributors 
-Mathew Popowski, Minh Huynh, Ryan Roberts, Ryan Spreier, Zach Elms  
+Mathew Popowski
+Minh Huynh
+Ryan Roberts
+Ryan Spreier, Zach Elms  
 
 ## Purpose  
 
