@@ -1,4 +1,6 @@
 #### First Steps
+* Can view the plugin repository here: https://github.com/Motive-ROS2/Motive-Plugin
+* If using Jetmax robots, can find ros2 packages for it here: https://github.com/Motive-ROS2/Jetson-Ros2-Packages
 * Clone the plugin repository into the "src/" directory of an existing ROS2 workspace.
 * Add the NatNet library (libNatNet.so) to the path by placing it in "/lib" and "/usr/local/lib". 
 * Navigate to the ROS2 workspace and build using Colcon.
