@@ -3,10 +3,15 @@
 Cody Hugie
 Amos Parmenter
 #### Contributors 
-Mathew Popowski
+Mathew Popowsk
+
 Minh Huynh
+
 Ryan Roberts
-Ryan Spreier, Zach Elms  
+
+Ryan Spreier
+
+Zach Elms  
 
 ## Purpose  
 
